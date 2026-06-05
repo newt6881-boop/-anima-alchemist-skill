@@ -1,0 +1,28 @@
+{
+  "name": "anima-alchemist-mcp",
+  "version": "2.0.0",
+  "description": "灵魂炼金术士 MCP 服务器 - 融合莎士比亚、弗洛伊德、阿德勒、荣格四大灵魂的心理戏剧引擎",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "psychology",
+    "theatre",
+    "freud",
+    "jung",
+    "adler",
+    "shakespeare",
+    "character-analysis",
+    "storytelling",
+    "therapy"
+  ],
+  "author": "灵魂炼金院",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
